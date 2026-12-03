@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Where Did Earth’s Water Come From?</title>
+    <meta name="description" content="PCS 181 final project on the origin of Earth’s water, with a D/H mixing lab and a 3D Grand Tack model." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2342677F'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <p class="site-title"><a href="#top">Earth’s Water</a></p>
+        <nav class="site-nav" aria-label="Sections">
+          <ul>
+            <li><a href="#evidence">D/H</a></li>
+            <li><a href="#lab">Mixing lab</a></li>
+            <li><a href="#solar-system">3D model</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#references">References</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="section intro" id="top">
+        <div class="container">
+          <h1>PCS 181 Final Project: Where Did Earth’s Water Come From?</h1>
+          <p>
+            About 71% of Earth’s surface is water (<a class="cite" href="#ref-usgs-nd">U.S. Geological Survey, n.d.</a>),
+            but Earth formed inside the “snow line”, the distance from the Sun where it was too hot for ice, so it should
+            have started out pretty dry (<a class="cite" href="#ref-meech-2020">Meech &amp; Raymond, 2020</a>). Scientists
+            still don’t agree on how it got wet, and I looked at three explanations:
+          </p>
+          <ul class="explanation-list">
+            <li class="h-asteroid"><strong>A. Asteroids:</strong> asteroids in the outer asteroid belt formed with ice inside them and later crashed into Earth, and water in samples from asteroid Ryugu matches the oceans (<a class="cite" href="#ref-piani-2023">Piani et al., 2023</a>).</li>
+            <li class="h-comet"><strong>B. Comets:</strong> comets are mostly ice, so they could have brought it, but while comet Hartley 2 matches the oceans (<a class="cite" href="#ref-hartogh-2011">Hartogh et al., 2011</a>), comet 67P has about three times as much deuterium (<a class="cite" href="#ref-altwegg-2015">Altwegg et al., 2015</a>).</li>
+            <li class="h-primordial"><strong>C. Primordial water:</strong> Earth had it from the start, since meteorites made of the same material as Earth hold enough hydrogen for several oceans (<a class="cite" href="#ref-piani-2020">Piani et al., 2020</a>), and Earth may have soaked up a bit more from the gas around the young Sun (<a class="cite" href="#ref-wu-2018">Wu et al., 2018</a>).</li>
+          </ul>
+          <p class="note">
+            This site is the short version, mainly for the two interactive parts. My full explanation and evaluation of
+            each idea is in my supplementary document.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="evidence">
+        <div class="container">
+          <h2>1. The D/H Clue</h2>
+          <p>
+            Hydrogen has a heavier version called deuterium, which has an extra neutron. Ice that forms in colder places
+            ends up with more deuterium, so the deuterium-to-hydrogen ratio (D/H) works like a fingerprint for where water
+            came from (<a class="cite" href="#ref-meech-2020">Meech &amp; Raymond, 2020</a>). If a source matches the
+            oceans, it could be where our water came from.
+          </p>
+          <p class="table-caption"><em>Table 1: D/H ratios × 10⁻⁴ (so 1.56 means 1.56 deuterium atoms per 10,000 hydrogen). ± is 1σ, one standard deviation, unless marked.</em></p>
+          <table class="data-table">
+            <thead>
+              <tr><th>Source</th><th>D/H</th><th>Reference</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Solar nebula gas</td><td>≈ 0.21</td><td><a class="cite" href="#ref-lis-2019">Lis et al., 2019</a></td></tr>
+              <tr><td>Earth’s deep mantle (upper limit)</td><td>≤ 1.22</td><td><a class="cite" href="#ref-hallis-2015">Hallis et al., 2015</a></td></tr>
+              <tr><td>Enstatite chondrite meteorites</td><td>1.397 ± 0.005</td><td><a class="cite" href="#ref-piani-2020">Piani et al., 2020</a></td></tr>
+              <tr><td>Carbonaceous chondrite meteorites</td><td>1.40 ± 0.10</td><td><a class="cite" href="#ref-hartogh-2011">Hartogh et al., 2011</a></td></tr>
+              <tr><td><strong>Earth’s oceans (reference)</strong></td><td><strong>1.56</strong></td><td><a class="cite" href="#ref-lis-2019">Lis et al., 2019</a></td></tr>
+              <tr><td>Comet 103P/Hartley 2</td><td>1.61 ± 0.24</td><td><a class="cite" href="#ref-hartogh-2011">Hartogh et al., 2011</a></td></tr>
+              <tr><td>Comet 46P/Wirtanen</td><td>1.61 ± 0.65</td><td><a class="cite" href="#ref-lis-2019">Lis et al., 2019</a></td></tr>
+              <tr><td>Asteroid Ryugu</td><td>1.65 ± 0.19 (2σ)</td><td><a class="cite" href="#ref-piani-2023">Piani et al., 2023</a></td></tr>
+              <tr><td>Long-period comets (average of 6)</td><td>2.96 ± 0.25</td><td><a class="cite" href="#ref-hartogh-2011">Hartogh et al., 2011</a></td></tr>
+              <tr><td>Comet 67P/Churyumov–Gerasimenko</td><td>5.30 ± 0.70</td><td><a class="cite" href="#ref-altwegg-2015">Altwegg et al., 2015</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="lab">
+        <div class="container">
+          <h2>2. Mixing Lab</h2>
+          <p>
+            Earth’s water could be a mix of sources. Set what percent of Earth’s hydrogen came from each one and the lab
+            works out the D/H of the mix as a weighted average, where R is a source’s D/H and f is its share. Landing
+            within 1σ of the ocean value counts as a match, but very different mixes can match, which is why D/H alone
+            can’t settle the question.
+          </p>
+          <p class="equation">
+            R<sub>mix</sub> = f<sub>ast</sub>·R<sub>ast</sub> + f<sub>com</sub>·R<sub>com</sub> +
+            f<sub>inh</sub>·R<sub>inh</sub> + f<sub>neb</sub>·R<sub>neb</sub>
+          </p>
+
+          <div id="mixing-lab" class="lab">
+            <noscript><p>The mixing lab needs JavaScript.</p></noscript>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="solar-system">
+        <div class="container">
+          <h2>3. The Grand Tack in 3D</h2>
+          <p>
+            In the Grand Tack model, gas in the early disk dragged Jupiter in toward the Sun, then Saturn caught up and both
+            moved back out, throwing water-rich bodies from the outer asteroid belt toward Earth
+            (<a class="cite" href="#ref-walsh-2011">Walsh et al., 2011</a>). Drag the timeline to watch it (1 AU is the
+            Earth–Sun distance), and click a comet to see how its D/H compares.
+          </p>
+
+          <div class="instrument">
+            <div class="viewport" id="viewport">
+              <div class="viewport__canvas" id="scene-root" aria-hidden="true"></div>
+              <div class="viewport__labels" id="scene-labels" aria-hidden="true"></div>
+              <p class="viewport__hint" id="hud-hint" aria-hidden="true">drag to rotate, scroll to zoom</p>
+              <div class="viewport__fallback" id="scene-fallback" hidden>
+                <p>3D view unavailable: your browser couldn’t start WebGL 2. The timeline and comet info still work.</p>
+              </div>
+              <button type="button" class="btn viewport__reset" id="reset-view">Reset view</button>
+            </div>
+
+            <div class="control-panel">
+              <div class="control-panel__block">
+                <label for="tack-slider"><strong>Timeline</strong></label>
+                <div class="timeline-row">
+                  <input type="range" id="tack-slider" min="0" max="1000" step="1" value="0" aria-describedby="phase-text" />
+                  <button type="button" class="btn" id="tack-play" aria-pressed="false">Play</button>
+                </div>
+                <p class="readouts">
+                  Phase <span id="readout-phase">1 / 5</span> ·
+                  Jupiter <span id="readout-jupiter">3.50 AU</span> ·
+                  Saturn <span id="readout-saturn">4.50 AU</span>
+                </p>
+                <div class="phase-text" id="phase-text" aria-live="polite">
+                  <h3 id="phase-title">Before migration</h3>
+                  <p id="phase-body"></p>
+                </div>
+              </div>
+
+              <div class="control-panel__block">
+                <p id="comet-picker-label"><strong>Comets</strong></p>
+                <div class="comet-picker" role="group" aria-labelledby="comet-picker-label" id="comet-picker"></div>
+                <div class="comet-panel" id="comet-panel" aria-live="polite" tabindex="-1">
+                  <p>Pick a comet here or click one in the 3D view.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="small">This is a simplified version I made to match the paper, not a real simulation, and distances aren’t to scale. The comets are ones we see today, shown for comparison.</p>
+        </div>
+      </section>
+
+      <section class="section" id="conclusion">
+        <div class="container">
+          <h2>4. Next Steps and Conclusion</h2>
+          <p>
+            Earth’s water most likely came from more than one source, so I think the real question now is how much came from
+            each. To figure that out, scientists should start with lab work on asteroid samples, meteorites and deep-mantle
+            lava, since those samples already exist, and then measure more comets with missions like ESA’s Comet Interceptor
+            (<a class="cite" href="#ref-jones-2024">Jones et al., 2024</a>).
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="references">
+        <div class="container">
+          <h2>References</h2>
+          <ul class="bibliography">
+            <li id="ref-altwegg-2015">Altwegg, K., Balsiger, H., Bar-Nun, A., Berthelier, J. J., Bieler, A., Bochsler, P., Briois, C., Calmonte, U., Combi, M., De Keyser, J., Eberhardt, P., Fiethe, B., Fuselier, S., Gasc, S., Gombosi, T. I., Hansen, K. C., Hässig, M., Jäckel, A., Kopp, E., . . . Wurz, P. (2015). 67P/Churyumov-Gerasimenko, a Jupiter family comet with a high D/H ratio. <i>Science, 347</i>(6220), Article 1261952. <a href="https://doi.org/10.1126/science.1261952">https://doi.org/10.1126/science.1261952</a></li>
+            <li id="ref-hallis-2015">Hallis, L. J., Huss, G. R., Nagashima, K., Taylor, G. J., Halldórsson, S. A., Hilton, D. R., Mottl, M. J., &amp; Meech, K. J. (2015). Evidence for primordial water in Earth's deep mantle. <i>Science, 350</i>(6262), 795–797. <a href="https://doi.org/10.1126/science.aac4834">https://doi.org/10.1126/science.aac4834</a></li>
+            <li id="ref-hartogh-2011">Hartogh, P., Lis, D. C., Bockelée-Morvan, D., de Val-Borro, M., Biver, N., Küppers, M., Emprechtinger, M., Bergin, E. A., Crovisier, J., Rengel, M., Moreno, R., Szutowicz, S., &amp; Blake, G. A. (2011). Ocean-like water in the Jupiter-family comet 103P/Hartley 2. <i>Nature, 478</i>(7368), 218–220. <a href="https://doi.org/10.1038/nature10519">https://doi.org/10.1038/nature10519</a></li>
+            <li id="ref-jones-2024">Jones, G. H., Snodgrass, C., Tubiana, C., Küppers, M., Kawakita, H., Lara, L. M., Agarwal, J., André, N., Attree, N., Auster, U., Bagnulo, S., Bannister, M., Beth, A., Bowles, N., Coates, A., Colangeli, L., Corral van Damme, C., Da Deppo, V., De Keyser, J., . . . Ji, H. (2024). The Comet Interceptor mission. <i>Space Science Reviews, 220</i>(1), Article 9. <a href="https://doi.org/10.1007/s11214-023-01035-0">https://doi.org/10.1007/s11214-023-01035-0</a></li>
+            <li id="ref-lis-2019">Lis, D. C., Bockelée-Morvan, D., Güsten, R., Biver, N., Stutzki, J., Delorme, Y., Durán, C., Wiesemeyer, H., &amp; Okada, Y. (2019). Terrestrial deuterium-to-hydrogen ratio in water in hyperactive comets. <i>Astronomy &amp; Astrophysics, 625</i>, Article L5. <a href="https://doi.org/10.1051/0004-6361/201935554">https://doi.org/10.1051/0004-6361/201935554</a></li>
+            <li id="ref-meech-2020">Meech, K., &amp; Raymond, S. N. (2020). Origin of Earth's water: Sources and constraints. In V. S. Meadows, G. N. Arney, B. E. Schmidt, &amp; D. J. Des Marais (Eds.), <i>Planetary astrobiology</i> (pp. 325–354). University of Arizona Press. <a href="https://doi.org/10.2458/azu_uapress_9780816540068-ch013">https://doi.org/10.2458/azu_uapress_9780816540068-ch013</a></li>
+            <li id="ref-morbidelli-2000">Morbidelli, A., Chambers, J., Lunine, J. I., Petit, J. M., Robert, F., Valsecchi, G. B., &amp; Cyr, K. E. (2000). Source regions and timescales for the delivery of water to the Earth. <i>Meteoritics &amp; Planetary Science, 35</i>(6), 1309–1320. <a href="https://doi.org/10.1111/j.1945-5100.2000.tb01518.x">https://doi.org/10.1111/j.1945-5100.2000.tb01518.x</a></li>
+            <li id="ref-piani-2020">Piani, L., Marrocchi, Y., Rigaudier, T., Vacher, L. G., Thomassin, D., &amp; Marty, B. (2020). Earth's water may have been inherited from material similar to enstatite chondrite meteorites. <i>Science, 369</i>(6507), 1110–1113. <a href="https://doi.org/10.1126/science.aba1948">https://doi.org/10.1126/science.aba1948</a></li>
+            <li id="ref-piani-2023">Piani, L., Nagashima, K., Kawasaki, N., Sakamoto, N., Bajo, K.-i., Abe, Y., Aléon, J., Alexander, C. M. O'D., Amari, S., Amelin, Y., Bizzarro, M., Bouvier, A., Carlson, R. W., Chaussidon, M., Choi, B.-G., Dauphas, N., Davis, A. M., Di Rocco, T., Fujiya, W., . . . Yurimoto, H. (2023). Hydrogen isotopic composition of hydrous minerals in asteroid Ryugu. <i>The Astrophysical Journal Letters, 946</i>(2), Article L43. <a href="https://doi.org/10.3847/2041-8213/acc393">https://doi.org/10.3847/2041-8213/acc393</a></li>
+            <li id="ref-usgs-nd">U.S. Geological Survey. (n.d.). <i>How much water is there on Earth?</i> Water Science School. Retrieved November 29, 2026, from <a href="https://www.usgs.gov/water-science-school/science/how-much-water-there-earth">https://www.usgs.gov/water-science-school/science/how-much-water-there-earth</a></li>
+            <li id="ref-walsh-2011">Walsh, K. J., Morbidelli, A., Raymond, S. N., O'Brien, D. P., &amp; Mandell, A. M. (2011). A low mass for Mars from Jupiter's early gas-driven migration. <i>Nature, 475</i>(7355), 206–209. <a href="https://doi.org/10.1038/nature10201">https://doi.org/10.1038/nature10201</a></li>
+            <li id="ref-wu-2018">Wu, J., Desch, S. J., Schaefer, L., Elkins-Tanton, L. T., Pahlevan, K., &amp; Buseck, P. R. (2018). Origin of Earth's water: Chondritic inheritance plus nebular ingassing and storage of hydrogen in the core. <i>Journal of Geophysical Research: Planets, 123</i>(10), 2691–2712. <a href="https://doi.org/10.1029/2018JE005698">https://doi.org/10.1029/2018JE005698</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Ian Macwan · PCS 181 final project · 2026</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
